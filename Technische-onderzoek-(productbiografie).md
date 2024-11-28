@@ -78,6 +78,11 @@ app.listen(port, () => {
   console.log(`Proxy server draait op http://localhost:${port}`);
 });
 ```
+Met de variable const app = express() maak een nieuwe express server aan.
+app.use(cors()): Deze regel zorgt ervoor dat de server verzoeken van alle domeinen (cross-origin) accepteert door CORS in te schakelen.
+app.get('/proxy', async (req, res)): Dit definieert een route /proxy die, wanneer aangeroepen, de data van de externe WHO API ophaalt en de response terugstuurt.
+axios.get(apiUrl): Hier wordt een GET-verzoek gestuurd naar de WHO API om de levensverwachtingsdata op te halen.
+res.json(response.data): Als het verzoek succesvol is, wordt de data die ik van de API ontvangen heb in JSON-formaat teruggestuurd naar de frontend.
 
 In de  Fetch.js had ik een functie (fetchData) die gebruik maakt van fetch om de gegevens van de proxy server op te halen. Dit stelde me in staat om de gegevens van de WHO API via mijn eigen server te verkrijgen. Eindelijk!
 
