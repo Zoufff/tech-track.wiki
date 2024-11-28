@@ -2,7 +2,8 @@
 
 ## Maandag
 
-Vandaag heb ik voor het eerst gewerkt met D3. Ik heb oefeningen gemaakt (zie codepen link). Ik heb ook een start gemaakt aan mijn project. ik heb mijn svelte bestand opgezet en mijn data ingeladen (fatchen). Dat was wel lastig, maar met de hulp van anderen lukte het wel.
+Vandaag heb ik voor het eerst gewerkt met D3. Ik heb oefeningen gemaakt (https://codepen.io/souffff/pen/xxvaorw en
+https://codepen.io/souffff/pen/MWNqNaw). Ik heb ook een start gemaakt aan mijn project. ik heb mijn svelte bestand opgezet en mijn data ingeladen (fatchen). Dat was wel lastig, maar met de hulp van anderen lukte het wel.
 
 ## Dinsdag 
 
