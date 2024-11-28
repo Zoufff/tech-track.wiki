@@ -36,4 +36,6 @@ const config = {
 export default config;
 
 ```
+## Woensdag en donderdag
 
+Ik ben aan de slag gegaan met de puntjes op de i. 
