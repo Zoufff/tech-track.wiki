@@ -22,3 +22,4 @@ Volgendmij lag het aan het feit dat ik al mappen en een README.md had staan op m
 
 Ik ben verder gegaan met mijn code te editen. im wilde mijn code weer committen, maar ik kreeg telkens een foutmelding. 
 <img width="858" alt="Scherm­afbeelding 2024-11-24 om 14 16 31" src="https://github.com/user-attachments/assets/50a3840f-cc81-45f8-bc27-ceed2fcc65cc">
+Een docent heeft mij geholpen en ik begreep dat het probleem lag aan dat mijn project niet goed gelinkt was met mijn git. 
