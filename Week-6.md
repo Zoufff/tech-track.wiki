@@ -12,11 +12,6 @@ verder heb ik geprobeerd om mijn site te deployen op Vercel, maar helaas werkt h
 
 ## Dinsdag
 
-Vandaag ben ik bezig geweest met...
-
-nogsteeds het probleem cor acces denied. schijnt dat op vercel het ook niet werkt.
-deployen op vercel werkt.
-
 zo ziet mijn site er nu uit. Ik wil de Landcodes vervangen met volledige namen van de landen.
 <img width="1680" alt="Scherm­afbeelding 2024-11-27 om 18 55 58" src="https://github.com/user-attachments/assets/c30c03a0-57f4-46b0-a57e-5649c6260558">
 
@@ -41,4 +36,4 @@ const config = {
 export default config;
 
 ```
-jhbkjbnkjnk
+
