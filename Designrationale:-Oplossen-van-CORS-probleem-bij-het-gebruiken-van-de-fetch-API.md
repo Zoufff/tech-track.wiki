@@ -1,5 +1,14 @@
 # Designrationale
 
+pdf:
+
+[DR-SoufianeAyaou.pdf](https://github.com/user-attachments/files/17952187/DR-SoufianeAyaou.pdf)
+
+
+
+
+In tekst-formaat:
+
 ## 1. Onderzoeksvraag
 
 Ik ondervond een CORS-fout bij het gebruik van de Fetch API om data op te halen van de externe API `https://ghoapi.azureedge.net`. De foutmelding gaf aan dat de browser de request blokkeerde omdat de API geen `Access-Control-Allow-Origin` header stuurde. Mijn vraag was: **Hoe kan ik dit CORS-probleem oplossen?**
