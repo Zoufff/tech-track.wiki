@@ -2,7 +2,7 @@
 
 ## 1. Onderzoeksvraag
 
-Ik ondervond een CORS-fout bij het gebruik van de Fetch API om data op te halen van de externe API `https://ghoapi.azureedge.net`. De foutmelding gaf aan dat de browser de request blokkeerde omdat de API geen `Access-Control-Allow-Origin` header stuurde. Mijn vraag was: **Hoe kan ik dit CORS-probleem oplossen zonder browser-plugins en zorgen dat de oplossing ook werkt in productieomgevingen zoals Vercel?**
+Ik ondervond een CORS-fout bij het gebruik van de Fetch API om data op te halen van de externe API `https://ghoapi.azureedge.net`. De foutmelding gaf aan dat de browser de request blokkeerde omdat de API geen `Access-Control-Allow-Origin` header stuurde. Mijn vraag was: **Hoe kan ik dit CORS-probleem oplossen?**
 
 ## 2. Methode
 
