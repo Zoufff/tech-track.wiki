@@ -62,4 +62,4 @@ app.listen(port, () => {
 
 ## 4. Conclusie
 
-De proxy server oplossing was succesvol. Het stelde me in staat om CORS-beperkingen te omzeilen en data van de externe API op te halen zonder blokkades, zowel lokaal als in de productieomgeving. Deze aanpak biedt een robuuste manier om CORS-problemen in toekomstige projecten aan te pakken.
+De proxy server oplossing was succesvol. Het stelde me in staat om CORS-beperkingen te omzeilen en data van de externe API op te halen zonder blokkades, zowel lokaal als op Vercel. Deze aanpak biedt een robuuste manier om CORS-problemen in toekomstige projecten aan te pakken.
