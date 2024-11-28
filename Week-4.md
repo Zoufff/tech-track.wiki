@@ -21,7 +21,7 @@ Met datafetching moet ik dus de data verkijgen van alle landen in het meest rece
 
 ## Dinsdag
 
-Vandaag was ik helaas ziek. Docent de les voor mijn opgenomen. dat was heel fijn. wat heb ik geleerd: 
+Vandaag was ik helaas ziek. Docent de les voor mijn opgenomen. dat was heel fijn.
 
 
 ## Woensdag en donderdag
