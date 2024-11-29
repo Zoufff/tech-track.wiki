@@ -2,6 +2,26 @@
 
 ## Maandag
 ## Dinsdag
+User test en code review. Vandaag heb ik met 2 studenten een user test gedaan om te kijken of mijn website wel zo duidelijk is. Na de test ben mijn code samen met de studenten gaan reviewen:
+
+![WhatsApp Image 2024-11-29 at 08 07 45](https://github.com/user-attachments/assets/8f7a19d2-1503-4c1c-9fb4-3bb03f5ad77f)
+![WhatsApp Image 2024-11-29 at 08 07 46](https://github.com/user-attachments/assets/b33a3931-52f9-4d4f-b443-9b8044c208cb)
+![WhatsApp Image 2024-11-29 at 08 07 47](https://github.com/user-attachments/assets/a05bae60-5b9e-4d84-b3e7-573bfc4a5f22)
+![WhatsApp Image 2024-11-29 at 08 07 48](https://github.com/user-attachments/assets/2f37b9b8-5123-47b9-97a0-fe1af4350664)
+
+Uit de code review en user test blijkt: 
+- er moeten meer comments staan bij de code 
+- wellicht aparte componenten maken voor de buttons
+- Ik moet zsm mijn fetching api regelen
+- er mogen geen 'var' in js staan!
+- wellicht een zoekbar toevoegen aan je website
+- werk meer aan de vormgeving 
+- wellicht toevoegen van een mini game
+- gebruik van ';' is niet es6
+
+
+
+
 ## Vrijdag
 
 Vandaag zijn we aan de slag gegaan met het "Build and Deployment" van onze website. We moesten eerst een hosting diensten vinden die svelte ondersteunt en kan deployen. 
