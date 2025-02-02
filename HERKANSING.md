@@ -42,5 +42,8 @@ verbeterede code en gedeployed naar vercel:
 
 checken of de api werkt op mijn tech-trech project:
 
-<img width="1680" alt="Scherm­afbeelding 2025-02-02 om 12 43 50" src="https://github.com/user-attachments/assets/65508c11-80a5-41f3-a2b4-2b3411570fe1" />
+<img width="1680" alt="Scherm­afbeelding 2025-02-02 om 14 01 27" src="https://github.com/user-attachments/assets/9c753bed-c247-44ae-af64-1090f10eed95" />
+
+
+Ik heb cors header toegevoegd om het cors probleem op te lossen. vervolgens heb ik aangegeven in de cors header dat 'https://tech-track-mocha.vercel.app' een vertrouwde site is die dus info mag halen van de api. in de code van de fetching heb ik de url van de proxy server die online staat ingevoerd. Nadat ik alles netjes heb gedeployed werkte alles eindelijk. 
 
