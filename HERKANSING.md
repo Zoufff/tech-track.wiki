@@ -35,6 +35,10 @@ en ik zag op de site in de colsole.log een bekende fout..... de cors probleem. A
 
 verbeterede code en gedeployed naar vercel:
 
+<img width="1680" alt="Scherm­afbeelding 2025-02-02 om 13 56 20" src="https://github.com/user-attachments/assets/43de6ff5-144e-46ec-bd31-8213dc8db23c" />
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-02 om 13 57 28" src="https://github.com/user-attachments/assets/11623632-3b27-4f8b-b9e5-9c0c957e73d3" />
+
 
 checken of de api werkt op mijn tech-trech project:
 
