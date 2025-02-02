@@ -27,4 +27,9 @@ Ik ging mij zelf afvragen of de url die mijn terminal gaf wel klopt. Dit klopte 
 
 <img width="1680" alt="Scherm­afbeelding 2025-02-02 om 12 17 02" src="https://github.com/user-attachments/assets/768c47fd-95bf-459c-96b7-7c8821d3ea71" />
 
+ik heb vervolgens in mijn tech-track project in de fetch.js de url van de api veranderd naar https://mijn-proxy-qvsa6qe7x-zoufffs-projects.vercel.app/api/proxy.js: 
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-02 om 12 23 18" src="https://github.com/user-attachments/assets/b22a31ea-9bcc-4c11-aeec-7a7b45644bfc" />
+
+
 
