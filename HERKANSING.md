@@ -31,5 +31,9 @@ ik heb vervolgens in mijn tech-track project in de fetch.js de url van de api ve
 
 <img width="1680" alt="Scherm­afbeelding 2025-02-02 om 12 23 18" src="https://github.com/user-attachments/assets/b22a31ea-9bcc-4c11-aeec-7a7b45644bfc" />
 
+en ik zag op de site in de colsole.log een bekende fout..... de cors probleem. Aangezien ik dus eerder deze probleem had, wist ik al waar het probleem lag. Het lag aan de code van de proxy.js. Omdat mijn proxy server niet direct functioneerde op vercel had al het een en ander veranderd aan de code. Nadat de cors probleem zich weer voordoet heb ik de code verander, gedeployed en gechecked of het in de eerste instantie functioneerde op vercel als server en vervolgens gekeken of mijn tech track project de data goed weergeeft met de proxy server die online staat:
 
+verbeterede code en gedeployed naar vercel:
+
+checken of de api werkt op mijn tech-trech project:
 
