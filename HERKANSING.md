@@ -47,3 +47,49 @@ checken of de api werkt op mijn tech-trech project:
 
 Ik heb cors header toegevoegd om het cors probleem op te lossen. vervolgens heb ik aangegeven in de cors header dat 'https://tech-track-mocha.vercel.app' een vertrouwde site is die dus info mag halen van de api. in de code van de fetching heb ik de url van de proxy server die online staat ingevoerd. Nadat ik alles netjes heb gedeployed werkte alles eindelijk. 
 
+# Meer componenten maken
+
+Nog een punt waardoor ik dit vak moest herkansen is alles in een component maken. De reden waarom ik dit had gedaan is omdat ik veel problemen ervaarde bij het maken van componenten en heb dus verder hier geen aandacht aan besteed. 
+
+Ik heb weer geprobeerd componenten te maken maar ik kwam de volgende problemen tegen:
+
+Ik heb van de titel een component gemaakt, maar nadat ik het naar vercel ging deployen kreeg ik een 500 internal error. 
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 21 35 42" src="https://github.com/user-attachments/assets/cc7405e4-fc9b-434e-92e8-d963441c9837" />
+
+ik ben gaan kijken wat deze error betekent en ik kwam op het volgende:
+
+- Fout in de import of export
+- Verkeerde bestandsnaam of pad
+- Problemen bij het builden/deployen
+
+Dit is de code van de componenten:
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 21 38 41" src="https://github.com/user-attachments/assets/6a2c2037-7d74-4b58-8baa-03c8157c0a98" />
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 21 39 26" src="https://github.com/user-attachments/assets/1c62de32-ccbb-4451-8b59-57ba3297feea" />
+
+Na wat aan de code te hebben veranderd blijkt het tot te liggen aan de code van de component title. ik wilde het jaartal dynamisch maken met code maar dit geeft een error 500. Dus ik voeg gewoon handmatig het jaartal in van het nieuwste jaar waarvan data te vinden is van de api.
+
+
+Zo ziet het er nu uit. Het heeft nog wat werk aan de vormgeving nodig:
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 21 43 25" src="https://github.com/user-attachments/assets/a5f64aa8-2e48-425a-8df1-1dd693fa3159" />
+
+Ik heb van alle control functies een aparte component gemaakt, maar deze componenten werken niet. de zoekfunctie werkt niet, sorteren werkt niet en filteren werkt niet: 
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 22 20 42" src="https://github.com/user-attachments/assets/e6072d79-ead6-47a4-a798-bbba9c88901e" />
+
+het is heel lastig, want ik had alles binnen 1 component gedaan en nu moet ik als het ware het ontleden en in een aparte component plaatsen. Dat lukt nog wel, maar er komt telkens weer een 500 error op de pagina. Ik ga me richten op de zoekbalk funtie en kijken hoe ik deze werkende krijg en waar het probleem aan ligt. 
+
+code van de component ziet er zo uit:
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 22 50 44" src="https://github.com/user-attachments/assets/be4a9aee-e6e6-44a2-bffd-1899fa33b9f3" />
+
+
+Deze code die eigenlijk bij de component search hoort zit nog in mijn hoofdcomponent. Deze moet ik plaatesen in de search component. 
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-03 om 22 51 44" src="https://github.com/user-attachments/assets/db9428f6-cbd8-41a4-a262-aaaef82ef8d7" />
+
+
+
