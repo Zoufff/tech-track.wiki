@@ -1,6 +1,6 @@
 # Rare landcodes/namen uitsluiten
 
-Dit was een slodigheidsfoutje van mij. Ik had alle landcodes die ik bij de datafetchen gebruikt, zonder er goed naar te kijken of er geen rare namen zijn. Nadat ik de api goed had gebestudeerd zag ik dat er ook landcodes zijn die eigenlijk geen landen zijn, maar werelddelen of gemiddeldes. Deze codes heb ik eruit gehaald: 
+Dit was een slordigheidsfoutje van mij. Ik had alle landcodes die ik bij de datafetchen gebruikt, zonder er goed naar te kijken of er geen rare namen zijn. Nadat ik de api goed had bestudeerd zag ik dat er ook landcodes zijn die eigenlijk geen landen zijn, maar werelddelen of gemiddeldes. Deze codes heb ik eruit gehaald, want ik wil alleen landen tonen: 
 
 <img width="1086" alt="Scherm­afbeelding 2025-02-04 om 13 24 33" src="https://github.com/user-attachments/assets/56ae2536-881e-49b1-b59c-61154d3be5a4" />
 
