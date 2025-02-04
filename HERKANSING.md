@@ -55,7 +55,7 @@ Ik heb cors header toegevoegd om het cors probleem op te lossen. vervolgens heb 
 
 # Kleuren toevoegen aan de balken
 
-Ik heb een colorscale toevoegd zodat de balken kleuren naar de value (leeftijd levensverwachting) dat dus tussen rood en groen in zit:
+Ik heb een colorscale toevoegd zodat de balken kleuren naar de value (leeftijd levensverwachting) dat dus tussen rood en groen in zit (code van les):
 
 <img width="1479" alt="Scherm­afbeelding 2025-02-04 om 13 15 48" src="https://github.com/user-attachments/assets/4858dfe7-ce0f-4f1b-af16-fd3c0303eec8" />
 
