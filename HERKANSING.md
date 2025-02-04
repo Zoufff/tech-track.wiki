@@ -68,7 +68,9 @@ Eert waren de leeftijden van de levensverwachting 5 decimalen achter de comma. I
 # Label drop down menu aangepast
 
 De label had de naam "filter op locatie" wat niet duidelijk was voor de gebruiker. Dus ik heb de tekst veranderd naar "filter op werelddeel".
-<img width="231" alt="Scherm­afbeelding 2025-02-04 om 13 20 01" src="https://github.com/user-attachments/assets/b2ba06cb-e5e1-4079-9e9b-d18fe72146c1" />
+
+<img width="209" alt="Scherm­afbeelding 2025-02-04 om 13 27 51" src="https://github.com/user-attachments/assets/9c935841-ff3d-4f7c-b7ab-8fd1b2acdf3b" />
+
 
 # Meer componenten maken
 
