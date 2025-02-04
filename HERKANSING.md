@@ -1,3 +1,9 @@
+# Rare landcodes/namen uitsluiten
+
+Dit was een slodigheidsfoutje van mij. Ik had alle landcodes die ik bij de datafetchen gebruikt, zonder er goed naar te kijken of er geen rare namen zijn. Nadat ik de api goed had gebestudeerd zag ik dat er ook landcodes zijn die eigenlijk geen landen zijn, maar werelddelen of gemiddeldes. Deze codes heb ik eruit gehaald: 
+
+<img width="1086" alt="Scherm­afbeelding 2025-02-04 om 13 24 33" src="https://github.com/user-attachments/assets/56ae2536-881e-49b1-b59c-61154d3be5a4" />
+
 
 # live zetten van mijn proxy server
 
@@ -46,6 +52,23 @@ checken of de api werkt op mijn tech-trech project:
 
 
 Ik heb cors header toegevoegd om het cors probleem op te lossen. vervolgens heb ik aangegeven in de cors header dat 'https://tech-track-mocha.vercel.app' een vertrouwde site is die dus info mag halen van de api. in de code van de fetching heb ik de url van de proxy server die online staat ingevoerd. Nadat ik alles netjes heb gedeployed werkte alles eindelijk. 
+
+# Kleuren toevoegen aan de balken
+
+Ik heb een colorscale toevoegd zodat de balken kleuren naar de value (leeftijd levensverwachting) dat dus tussen rood en groen in zit:
+
+<img width="1479" alt="Scherm­afbeelding 2025-02-04 om 13 15 48" src="https://github.com/user-attachments/assets/4858dfe7-ce0f-4f1b-af16-fd3c0303eec8" />
+
+# leeftijd levensverwachting minder decimalen
+
+Eert waren de leeftijden van de levensverwachting 5 decimalen achter de comma. Ik heb het ingekort naar 2 decimalen, want het was niet zo overzichtelijk:
+
+<img width="231" alt="Scherm­afbeelding 2025-02-04 om 13 18 43" src="https://github.com/user-attachments/assets/686401ea-b90d-4520-8b25-6ae8bd87df63" />
+
+# Label drop down menu aangepast
+
+De label had de naam "filter op locatie" wat niet duidelijk was voor de gebruiker. Dus ik heb de tekst veranderd naar "filter op werelddeel".
+<img width="231" alt="Scherm­afbeelding 2025-02-04 om 13 20 01" src="https://github.com/user-attachments/assets/b2ba06cb-e5e1-4079-9e9b-d18fe72146c1" />
 
 # Meer componenten maken
 
