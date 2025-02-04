@@ -91,5 +91,14 @@ Deze code die eigenlijk bij de component search hoort zit nog in mijn hoofdcompo
 
 <img width="1680" alt="Scherm­afbeelding 2025-02-03 om 22 51 44" src="https://github.com/user-attachments/assets/db9428f6-cbd8-41a4-a262-aaaef82ef8d7" />
 
+Ik ervaarde veel problemen met mijn site na het uploaden. Elke keer nadat ik de javascript plaats in een apart component dan werkt de pagina niet en krijg ik een 500 error. Dus moet het liggen aan de code en het linken met mijn hoofdpagina. Ik kwam er zelf niet uit, dus ik hef het chatgpt gevraagd. Het blijkt dat ik de dataset moest inladen in mijn component en dat ik de component moest aanspreken in mijn hoofdcomponent op deze manier: <Search {data} {updateChart} />. Ik had het eerst op deze manier: <Search />, maar dat is dus niet juist:
+
+<img width="1680" alt="Scherm­afbeelding 2025-02-04 om 10 30 09" src="https://github.com/user-attachments/assets/aea808af-b4f1-4048-bcdd-da7df9335cd3" />
+
+<img width="431" alt="Scherm­afbeelding 2025-02-04 om 10 30 53" src="https://github.com/user-attachments/assets/8a64d4d9-4ddc-4af8-9f96-4176fe38156c" />
+
+De zoekbalk functioneerd nu wel. Ik ga de zelfde stappen volgen voor de andere componenten.
+
+
 
 
